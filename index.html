@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Axiom — Web Development & Automation</title>
+  <meta name="description" content="Custom web applications and workflow automation for businesses that need reliable, production-grade software — not templates." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <a href="/" class="logo">AXIOM</a>
+    <nav class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="nav-cta">Get in touch</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#services" class="mobile-link">Services</a>
+    <a href="#process" class="mobile-link">Process</a>
+    <a href="#work" class="mobile-link">Work</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <a href="#contact" class="mobile-cta">Get in touch</a>
+  </div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-tag animate-in" style="--delay:0ms">// web development &amp; automation</div>
+        <h1 class="hero-h1 animate-in" style="--delay:80ms">We build systems<br>that scale.</h1>
+        <p class="hero-sub animate-in" style="--delay:160ms">Custom web applications and workflow automation for businesses that need reliable, production-grade software — not templates.</p>
+        <div class="hero-btns animate-in" style="--delay:240ms">
+          <a href="#contact" class="btn-primary">Start a project</a>
+          <a href="#work" class="btn-ghost">View our work</a>
+        </div>
+      </div>
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+    </section>
+
+    <!-- TRUSTED BY -->
+    <div class="trusted">
+      <span class="trusted-label">TRUSTED BY</span>
+      <div class="trusted-divider"></div>
+      <div class="trusted-names">
+        <span>Meridian Co.</span>
+        <span>Stackform</span>
+        <span>Nuova Labs</span>
+        <span>Orbis Group</span>
+        <span>Celeriq</span>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <div class="section-header">
+        <div class="section-label">// services</div>
+        <h2 class="section-title">What we deliver</h2>
+      </div>
+      <div class="services-grid">
+        <div class="svc reveal">
+          <div class="svc-num">01 /</div>
+          <h3 class="svc-title">Web development</h3>
+          <p class="svc-desc">End-to-end build of web applications, dashboards, and platforms — from architecture to deployment.</p>
+          <ul class="svc-list">
+            <li>React / Next.js applications</li>
+            <li>Custom CMS integrations</li>
+            <li>Performance-optimised builds</li>
+          </ul>
+        </div>
+        <div class="svc reveal">
+          <div class="svc-num">02 /</div>
+          <h3 class="svc-title">Workflow automation</h3>
+          <p class="svc-desc">Eliminate manual processes. We connect your tools, automate triggers, and build custom pipelines.</p>
+          <ul class="svc-list">
+            <li>Zapier / Make replacements</li>
+            <li>Custom automation scripts</li>
+            <li>Event-driven workflows</li>
+          </ul>
+        </div>
+        <div class="svc reveal">
+          <div class="svc-num">03 /</div>
+          <h3 class="svc-title">API &amp; integrations</h3>
+          <p class="svc-desc">Connect any stack. CRM, ERP, payment, logistics — we build reliable integrations that don't break.</p>
+          <ul class="svc-list">
+            <li>REST &amp; GraphQL APIs</li>
+            <li>Third-party connectors</li>
+            <li>Webhook infrastructure</li>
+          </ul>
+        </div>
+        <div class="svc reveal">
+          <div class="svc-num">04 /</div>
+          <h3 class="svc-title">E-commerce builds</h3>
+          <p class="svc-desc">Custom storefronts, headless commerce, inventory automation, and checkout optimisation.</p>
+          <ul class="svc-list">
+            <li>Shopify / headless builds</li>
+            <li>Inventory sync automation</li>
+            <li>Conversion optimisation</li>
+          </ul>
+        </div>
+        <div class="svc reveal">
+          <div class="svc-num">05 /</div>
+          <h3 class="svc-title">Data pipelines</h3>
+          <p class="svc-desc">Move, transform, and surface your business data. Real-time dashboards and scheduled reports.</p>
+          <ul class="svc-list">
+            <li>ETL pipelines</li>
+            <li>Real-time analytics dashboards</li>
+            <li>Automated reporting</li>
+          </ul>
+        </div>
+        <div class="svc reveal">
+          <div class="svc-num">06 /</div>
+          <h3 class="svc-title">Ongoing support</h3>
+          <p class="svc-desc">Retainer-based maintenance, performance monitoring, and feature development as you grow.</p>
+          <ul class="svc-list">
+            <li>Monthly retainer plans</li>
+            <li>Uptime monitoring</li>
+            <li>Priority feature requests</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section class="process" id="process">
+      <div class="section-header">
+        <div class="section-label">// how we work</div>
+        <h2 class="section-title">Our process</h2>
+      </div>
+      <div class="steps">
+        <div class="step reveal">
+          <div class="step-num">01</div>
+          <div class="step-connector"></div>
+          <h3 class="step-name">Discovery</h3>
+          <p class="step-desc">Understand scope, constraints, and technical requirements. We ask the right questions upfront so nothing breaks later.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">02</div>
+          <div class="step-connector"></div>
+          <h3 class="step-name">Architecture</h3>
+          <p class="step-desc">Design system structure, data models, and integrations before a single line of code is written.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">03</div>
+          <div class="step-connector"></div>
+          <h3 class="step-name">Build</h3>
+          <p class="step-desc">Iterative development with weekly check-ins and live demos. You see progress, not promises.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">04</div>
+          <div class="step-connector"></div>
+          <h3 class="step-name">QA &amp; deploy</h3>
+          <p class="step-desc">Full testing cycle, staging environment review, and zero-downtime production launch.</p>
+        </div>
+        <div class="step reveal">
+          <div class="step-num">05</div>
+          <div class="step-connector" style="opacity:0"></div>
+          <h3 class="step-name">Optimise</h3>
+          <p class="step-desc">Monitor, improve, and scale after launch. We don't disappear after delivery.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK / CASE STUDIES -->
+    <section class="work" id="work">
+      <div class="section-header">
+        <div class="section-label">// selected work</div>
+        <h2 class="section-title">Case studies</h2>
+      </div>
+      <div class="work-grid">
+        <div class="work-card reveal">
+          <div class="work-meta">
+            <span class="work-tag">Web application</span>
+            <span class="work-year">2025</span>
+          </div>
+          <h3 class="work-title">Meridian Co. — Operations Dashboard</h3>
+          <p class="work-desc">Built a real-time operations dashboard consolidating data from 6 internal tools into a single interface. Reduced daily reporting time by 3 hours.</p>
+          <div class="work-stack">
+            <span>Next.js</span><span>PostgreSQL</span><span>Vercel</span>
+          </div>
+        </div>
+        <div class="work-card reveal">
+          <div class="work-meta">
+            <span class="work-tag">Automation</span>
+            <span class="work-year">2025</span>
+          </div>
+          <h3 class="work-title">Stackform — Lead pipeline automation</h3>
+          <p class="work-desc">Automated their entire lead intake, CRM update, and email follow-up sequence. What took 4 hours daily now runs without human input.</p>
+          <div class="work-stack">
+            <span>Node.js</span><span>HubSpot API</span><span>AWS Lambda</span>
+          </div>
+        </div>
+        <div class="work-card reveal">
+          <div class="work-meta">
+            <span class="work-tag">E-commerce</span>
+            <span class="work-year">2024</span>
+          </div>
+          <h3 class="work-title">Nuova Labs — Headless storefront</h3>
+          <p class="work-desc">Rebuilt their Shopify storefront headless with a custom Next.js front-end. Page load time dropped from 4.2s to 0.8s. Conversion up 34%.</p>
+          <div class="work-stack">
+            <span>Next.js</span><span>Shopify API</span><span>Tailwind</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- METRICS -->
+    <section class="metrics">
+      <div class="metric reveal">
+        <div class="metric-num">40+</div>
+        <div class="metric-label">Projects delivered</div>
+      </div>
+      <div class="metric-divider"></div>
+      <div class="metric reveal">
+        <div class="metric-num">98%</div>
+        <div class="metric-label">On-time delivery rate</div>
+      </div>
+      <div class="metric-divider"></div>
+      <div class="metric reveal">
+        <div class="metric-num">24h</div>
+        <div class="metric-label">Response to all briefs</div>
+      </div>
+      <div class="metric-divider"></div>
+      <div class="metric reveal">
+        <div class="metric-num">5yr</div>
+        <div class="metric-label">Average client retention</div>
+      </div>
+    </section>
+
+    <!-- CTA STRIP -->
+    <section class="cta-strip">
+      <div class="cta-left">
+        <h2 class="cta-title">Ready to automate<br>your business?</h2>
+        <p class="cta-sub">We respond to all briefs within 24 hours.</p>
+      </div>
+      <a href="#contact" class="btn-primary btn-large">Send us a brief</a>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="section-header">
+        <div class="section-label">// contact</div>
+        <h2 class="section-title">Start a project</h2>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-info">
+          <p class="contact-copy">Tell us what you're building. We'll come back with an honest assessment and a plan — no sales pitch, no fluff.</p>
+          <div class="contact-detail">
+            <span class="contact-detail-label">Email</span>
+            <a href="mailto:hello@axiom.dev" class="contact-detail-val">hello@axiom.dev</a>
+          </div>
+          <div class="contact-detail">
+            <span class="contact-detail-label">LinkedIn</span>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="contact-detail-val">axiom-dev</a>
+          </div>
+          <div class="contact-detail">
+            <span class="contact-detail-label">Response time</span>
+            <span class="contact-detail-val">Within 24 hours</span>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="company">Company</label>
+              <input type="text" id="company" name="company" placeholder="Company name" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="project-type">Project type</label>
+              <select id="project-type" name="project-type">
+                <option value="" disabled selected>Select type</option>
+                <option>Web development</option>
+                <option>Workflow automation</option>
+                <option>API &amp; integrations</option>
+                <option>E-commerce</option>
+                <option>Data pipeline</option>
+                <option>Both / multiple</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="budget">Budget range</label>
+              <select id="budget" name="budget">
+                <option value="" disabled selected>Select range</option>
+                <option>Under $5,000</option>
+                <option>$5,000 – $15,000</option>
+                <option>$15,000 – $50,000</option>
+                <option>$50,000+</option>
+                <option>Ongoing retainer</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Brief</label>
+            <textarea id="message" name="message" rows="5" placeholder="Describe what you're trying to build or automate..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary btn-submit">Send brief</button>
+          <div class="form-success" id="formSuccess">
+            <span class="success-icon">✓</span> Message received. We'll be in touch within 24 hours.
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="footer-logo">AXIOM</span>
+        <span class="footer-copy">© 2026 Axiom. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#work">Work</a>
+        <a href="mailto:hello@axiom.dev">hello@axiom.dev</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
